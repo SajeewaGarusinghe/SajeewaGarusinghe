@@ -1,7 +1,7 @@
 <a href="https://github.com/SajeewaGarusinghe">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SajeewaGarusinghe/SajeewaGarusinghe/main/dark.svg">
-    <img alt="Sajeewa Garusinghe — Senior Software Engineer @ Alibaba Group" src="https://raw.githubusercontent.com/SajeewaGarusinghe/SajeewaGarusinghe/main/light.svg">
+    <!-- <img alt="Sajeewa Garusinghe — Senior Software Engineer @ Alibaba Group" src="https://raw.githubusercontent.com/SajeewaGarusinghe/SajeewaGarusinghe/main/light.svg"> -->
   </picture>
 </a>
 
